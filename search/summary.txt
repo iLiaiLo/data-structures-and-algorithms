@@ -1,0 +1,28 @@
+linear search requires O(n) time 
+binary search requires O(log(n)) time
+
+despite the fact that binary search is faster than linear search
+it does not work on unsorted arrays
+
+unlike linear search which works on every condition even when array is unsorted
+
+but if array is already sorted binary search wins
+
+overall complexity for binary search of array is sorted
+O(nlog(n))+O(log(n))=O(log(n)*(n+1))
+
+overall complexity for linear search if array is sorted
+O(nlog(n))+O(n)=O(n*(log(n)+1)) > O(log(n)*(n+1))
+
+if array is unsorted then linear search wins
+
+O(n)<O(n*log(n))+O(log(n))=O(log(n)*(n+1))
+
+if we want to find elements many times
+then binary search wins
+linear - O(k*n) binary - O(n*log n + k*log n)
+
+log(n)(k+n) k*n
+
+for big n kn>log(n)(n+k)
+and this is why binary search wins;
