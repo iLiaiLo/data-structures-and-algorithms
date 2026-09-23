@@ -1,0 +1,13 @@
+A stack is a linear data structure that follows the FILO (First In, Last Out) or LIFO (Last In, First Out) principle.
+
+Adding (push) an element takes O(1) time.
+
+Removing (pop) the top element takes O(1) time.
+
+Accessing (peek) the top element takes O(1) time.
+
+Unlike arrays, a stack is designed to access only its top element directly. If we want to access an element below the top, we generally need to remove the elements above it one by one, which takes O(n) time.
+
+A stack also does not support inserting an element at an arbitrary position or directly modifying an element at a specific position. Its operations are primarily performed at the top of the stack.
+
+
