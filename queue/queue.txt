@@ -1,0 +1,15 @@
+A queue is a linear data structure that follows the FIFO (First In, First Out) principle.
+
+Inserting (enqueue) an element takes O(1) time.
+
+Removing (dequeue) the first element takes O(n) time since we shift one index
+
+Accessing (peek) the first element takes O(1) time.
+
+Accessing an element other than the first element is generally O(n) because a queue only provides direct access to the element at the front.
+
+Unlike a stack, where we can only remove the last (top) element, a queue allows us to remove the first (front) element.
+
+Unlike an array, where we can directly access any element by its index, a queue is designed to access its elements through its front and rear.
+
+Additionally, we cannot normally insert, remove, or modify an element at an arbitrary position in a queue. Elements are added at the rear and removed from the front.
